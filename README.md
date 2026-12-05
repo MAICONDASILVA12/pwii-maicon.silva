@@ -1,4 +1,4 @@
-# PWII - Programação Web II (ETEC) - Gabriel Cleto
+# PWII - Programação Web II (ETEC) - Maicon da Silva
 
 Repositório de exercícios, projetos e atividades desenvolvidos nas aulas de Programação Web II com o Professor André na ETEC.
 
@@ -22,7 +22,7 @@ Repositório de exercícios, projetos e atividades desenvolvidos nas aulas de Pr
 ## 🚀 Como Executar Localmente (XAMPP)
 
 1. Inicie o **Apache** e o **MySQL** através do Painel de Controle do XAMPP.
-2. Copie ou crie um atalho da pasta `PWII-Gabriel-Cleto` (ou das subpastas `php_aulas`, `site`, `Projeto_Cadastro`) em:
+2. Copie ou crie um atalho da pasta `PWII-Maicon-Silva` (ou das subpastas `php_aulas`, `site`, `Projeto_Cadastro`) em:
    ```text
    C:\xampp\htdocs\
    ```
@@ -32,7 +32,7 @@ Repositório de exercícios, projetos e atividades desenvolvidos nas aulas de Pr
      * `php_aulas/cookies/cookies.sql`
      * `Projeto_Cadastro/banco_cadastro.sql`
 4. Acesse as aplicações pelo navegador:
-   * **Aulas de PHP**: [http://localhost/PWII-Gabriel-Cleto/php_aulas/](http://localhost/PWII-Gabriel-Cleto/php_aulas/)
-   * **Sistema de Cookies & Login**: [http://localhost/PWII-Gabriel-Cleto/php_aulas/cookies/login.html](http://localhost/PWII-Gabriel-Cleto/php_aulas/cookies/login.html)
-   * **Site Institucional**: [http://localhost/PWII-Gabriel-Cleto/site/](http://localhost/PWII-Gabriel-Cleto/site/)
-   * **Projeto Cadastro (CRUD)**: [http://localhost/PWII-Gabriel-Cleto/Projeto_Cadastro/cadastro.html](http://localhost/PWII-Gabriel-Cleto/Projeto_Cadastro/cadastro.html)
+   * **Aulas de PHP**: [http://localhost/PWII-Maicon-Silva/php_aulas/](http://localhost/PWII-Maicon-Silva/php_aulas/)
+   * **Sistema de Cookies & Login**: [http://localhost/PWII-Maicon-Silva/php_aulas/cookies/login.html](http://localhost/PWII-Maicon-Silva/php_aulas/cookies/login.html)
+   * **Site Institucional**: [http://localhost/PWII-Maicon-Silva/site/](http://localhost/PWII-Maicon-Silva/site/)
+   * **Projeto Cadastro (CRUD)**: [http://localhost/PWII-Maicon-Silva/Projeto_Cadastro/cadastro.html](http://localhost/PWII-Maicon-Silva/Projeto_Cadastro/cadastro.html)
