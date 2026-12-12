@@ -1,0 +1,40 @@
+/* 2 - media query: por defeito )em ecrãs maiores que 500px), o <h1> fica vermelho */
+h1 {
+    color: red;
+}
+
+/* Aplica-se apenas em ecrãs (screen) com largura até 500px (abordagem desktop-first):
+ o <h1> passa a azul devido  á mesma especificidade do seletor e á ordem em cascata */
+@media screen and (max-width: 500px) {
+    h1 {
+        color: blue;
+    }
+}
+
+/* 3 - min-width: estilo base do parágrafo para ecrãs menores que 800px */
+
+p { 
+    background-color: red;
+    color: #000; /*Preto*/
+}
+ /* A partir de 800px de largura (inclusive), o parágrafo muda de cor de fundo 
+ (tom azul-acinzentado #789) e de texto (vermelho)*/
+@media screen and (min-width: 800px) {
+    p{
+        background-color: #789;
+        color: red;
+    }
+}
+
+/* 4 - landscape: por defeito, o elemento <h3> fica oculto de fluxo vísual  */
+h3 {
+    display: none;
+}
+/* Quando o ecrã está  em orientação horizontal (largura maior que a altura),
+o <h3> volta a ser exibido como bloco */
+@media screen and (orientation: landscape) {
+    h3 {
+    display: block;
+       }
+}
+
